@@ -1,15 +1,25 @@
 {
- "generated": "2026-12-02 08:07",
+ "generated": "2026-12-03 08:07",
  "new": [
   {
-   "id": "572",
-   "source": "출자사업알리미(TG)",
-   "title": "농림수산식품모태펀드 2026년 5차 추가 출자사업(농식품 계정) 업무집행조합원 선정 결과",
-   "date": "2026-12-01",
-   "deadline": "",
-   "lp": "농업정책보험금융원",
-   "category": "농금",
-   "url": "https://www.apfs.kr/front/board/boardContentsView.do?miv_pageNo=1&miv_pageSize=&total_cnt=&LISTOP=&mode=W&contId=15287&delYn=N&menuId=41&boardId=10026&selTab=1&requestUrl=&searchKey=A&searchTxt="
+   "id": "950",
+   "source": "VC협회(종합)",
+   "title": "2026년도 「대전 D-도약 펀드」 출자사업 공고",
+   "date": "2026-12-02",
+   "deadline": "2026-12-22",
+   "lp": "대전투자금융",
+   "category": "",
+   "url": "http://kvca.mir9.co.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&po_no=950"
+  },
+  {
+   "id": "132007",
+   "source": "벤처투자종합포털(종합)",
+   "title": "2026년도 「대전 D-도약 펀드」 출자사업 공고",
+   "date": "2026-12-02",
+   "deadline": "2026-12-22",
+   "lp": "대전투자금융",
+   "category": "",
+   "url": "https://www.vcs.go.kr/web/portal/bbs/invtnotice/132007?cp=1&pageSize=50&bcId=invtnotice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true"
   }
  ],
  "all": [
@@ -734,6 +744,16 @@
    "url": "https://ngf.kdb.co.kr/GFIMMG01N00.act"
   },
   {
+   "id": "950",
+   "source": "VC협회(종합)",
+   "title": "2026년도 「대전 D-도약 펀드」 출자사업 공고",
+   "date": "2026-12-02",
+   "deadline": "2026-12-22",
+   "lp": "대전투자금융",
+   "category": "",
+   "url": "http://kvca.mir9.co.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&po_no=950"
+  },
+  {
    "id": "949",
    "source": "VC협회(종합)",
    "title": "2026년 하반기(1차) 엔에이치 상생 성장 벤처모펀드 출자사업 공고",
@@ -924,14 +944,14 @@
    "url": "http://kvca.mir9.co.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&po_no=891"
   },
   {
-   "id": "880",
-   "source": "VC협회(종합)",
-   "title": "2026 SBA Global Startup Fund 공고",
-   "date": "2026-07-22",
-   "deadline": "2026-08-21",
-   "lp": "서울경제진흥원",
+   "id": "132007",
+   "source": "벤처투자종합포털(종합)",
+   "title": "2026년도 「대전 D-도약 펀드」 출자사업 공고",
+   "date": "2026-12-02",
+   "deadline": "2026-12-22",
+   "lp": "대전투자금융",
    "category": "",
-   "url": "http://kvca.mir9.co.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&po_no=880"
+   "url": "https://www.vcs.go.kr/web/portal/bbs/invtnotice/132007?cp=1&pageSize=50&bcId=invtnotice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true"
   },
   {
    "id": "131968",
@@ -1424,16 +1444,6 @@
    "url": "https://www.vcs.go.kr/web/portal/bbs/invtnotice/130245?cp=1&pageSize=50&bcId=invtnotice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true"
   },
   {
-   "id": "130236",
-   "source": "벤처투자종합포털(종합)",
-   "title": "2026년 한국만화영상진흥원 출자사업 공고",
-   "date": "2026-04-27",
-   "deadline": "2026-05-15",
-   "lp": "(재)한국만화영상진흥원",
-   "category": "",
-   "url": "https://www.vcs.go.kr/web/portal/bbs/invtnotice/130236?cp=1&pageSize=50&bcId=invtnotice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true"
-  },
-  {
    "id": "187716",
    "source": "산업은행",
    "title": "『정책금융기관 글로벌 스케일업 협력펀드』 위탁운용사 선정 결과",
@@ -1442,16 +1452,6 @@
    "lp": "한국산업은행",
    "category": "안내",
    "url": "https://www.kdb.co.kr/BOUBUF02N00.act?GmBrnId=&tabYn=&popupYn=&replyCntYn=&ECY_PWD=&_mnuId=IHIHIR0087&_PARAM_NAME=NEXT_DATA&_PARM_DATA=%7B%22ITR_NAC_ID_MNG_SNO%22%3A%22187716%22%2C%22ITR_BLB_ID%22%3A%22STD119%22%2C%22NAC_SNO%22%3A%22%22%2C%22SEARCH_CONDITION%22%3A%22ZZ%22%2C%22SEARCH_KEYWORD%22%3A%22%22%2C%22SEARCH_CATEGORY%22%3A%22ZZ%22%2C%22ORDER_TYPE%22%3A%22new%22%2C%22FIRST_MENU_ID%22%3A%22CHBIPR23N00%22%2C%22TAB%22%3A%22%22%2C%22viewPage%22%3A%2210%22%2C%22searchCondition%22%3A%22ZZ%22%2C%22searchKeyword%22%3A%22%22%2C%22searchCategory%22%3A%22ZZ%22%2C%22inqCntSotYn%22%3A%22%22%2C%22pageNo%22%3A1%2C%22GmBrnId%22%3A%22%22%2C%22tabYn%22%3A%22%22%2C%22popupYn%22%3A%22%22%2C%22replyCntYn%22%3A%22%22%7D"
-  },
-  {
-   "id": "187568",
-   "source": "산업은행",
-   "title": "『정책금융기관 글로벌 스케일업 협력펀드』 위탁운용사 선정 서류심사 결과",
-   "date": "2026-10-23",
-   "deadline": "",
-   "lp": "한국산업은행",
-   "category": "안내",
-   "url": "https://www.kdb.co.kr/BOUBUF02N00.act?GmBrnId=&tabYn=&popupYn=&replyCntYn=&ECY_PWD=&_mnuId=IHIHIR0087&_PARAM_NAME=NEXT_DATA&_PARM_DATA=%7B%22ITR_NAC_ID_MNG_SNO%22%3A%22187568%22%2C%22ITR_BLB_ID%22%3A%22STD119%22%2C%22NAC_SNO%22%3A%22%22%2C%22SEARCH_CONDITION%22%3A%22ZZ%22%2C%22SEARCH_KEYWORD%22%3A%22%22%2C%22SEARCH_CATEGORY%22%3A%22ZZ%22%2C%22ORDER_TYPE%22%3A%22new%22%2C%22FIRST_MENU_ID%22%3A%22CHBIPR23N00%22%2C%22TAB%22%3A%22%22%2C%22viewPage%22%3A%2210%22%2C%22searchCondition%22%3A%22ZZ%22%2C%22searchKeyword%22%3A%22%22%2C%22searchCategory%22%3A%22ZZ%22%2C%22inqCntSotYn%22%3A%22%22%2C%22pageNo%22%3A1%2C%22GmBrnId%22%3A%22%22%2C%22tabYn%22%3A%22%22%2C%22popupYn%22%3A%22%22%2C%22replyCntYn%22%3A%22%22%7D"
   },
   {
    "id": "553",
@@ -1712,16 +1712,6 @@
    "lp": "KIF(한국IT펀드)",
    "category": "",
    "url": "https://www.ktoa.or.kr/ko/notice/bidding/view?pageIndex=1&pageRowSize=10&listRowSize=10&detailsKey=50098&q=&f=1"
-  },
-  {
-   "id": "50096",
-   "source": "KIF(KTOA)",
-   "title": "2025년 KIF투자조합 업무집행조합원 선정 제안서 접수결과",
-   "date": "2025-08-29",
-   "deadline": "",
-   "lp": "KIF(한국IT펀드)",
-   "category": "",
-   "url": "https://www.ktoa.or.kr/ko/notice/bidding/view?pageIndex=1&pageRowSize=10&listRowSize=10&detailsKey=50096&q=&f=1"
   },
   {
    "id": "164169",
@@ -2520,9 +2510,9 @@
   "국민성장펀드": 21,
   "VC협회(종합)": 20,
   "벤처투자종합포털(종합)": 50,
-  "산업은행": 2,
+  "산업은행": 1,
   "출자사업알리미(TG)": 20,
-  "KIF(KTOA)": 7,
+  "KIF(KTOA)": 6,
   "중소기업중앙회": 5,
   "행정공제회": 2,
   "경찰공제회": 1,
