@@ -1,28 +1,58 @@
 {
- "generated": "2026-12-03 08:07",
+ "generated": "2026-12-04 08:07",
  "new": [
   {
-   "id": "950",
-   "source": "VC협회(종합)",
-   "title": "2026년도 「대전 D-도약 펀드」 출자사업 공고",
-   "date": "2026-12-02",
-   "deadline": "2026-12-22",
-   "lp": "대전투자금융",
-   "category": "",
-   "url": "http://kvca.mir9.co.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&po_no=950"
+   "id": "5253",
+   "source": "모태펀드(KVIC)",
+   "title": "지역모펀드(경북·전남 지역혁신, 경북-포스코 혁신성장, 충남 기업성장 벤처펀드) 2026년 출자사업 선정 결과",
+   "date": "2026-12-03",
+   "deadline": "",
+   "lp": "한국벤처투자",
+   "category": "선정결과",
+   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5253"
   },
   {
-   "id": "132007",
-   "source": "벤처투자종합포털(종합)",
-   "title": "2026년도 「대전 D-도약 펀드」 출자사업 공고",
-   "date": "2026-12-02",
-   "deadline": "2026-12-22",
-   "lp": "대전투자금융",
-   "category": "",
-   "url": "https://www.vcs.go.kr/web/portal/bbs/invtnotice/132007?cp=1&pageSize=50&bcId=invtnotice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true"
+   "id": "1143",
+   "source": "한국성장금융",
+   "title": "【접수현황】「연기금투자풀 펀드」 상장기업 혁신성장펀드 위탁운용사 접수 현황",
+   "date": "2026-12-03",
+   "deadline": "",
+   "lp": "한국성장금융",
+   "category": "접수현황",
+   "url": "https://m.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1143&str_type=1&tab=1"
+  },
+  {
+   "id": "573",
+   "source": "출자사업알리미(TG)",
+   "title": "【접수현황】「연기금투자풀 펀드」 상장기업 혁신성장펀드 위탁운용사 접수 현황",
+   "date": "2026-12-03",
+   "deadline": "",
+   "lp": "한국성장금융",
+   "category": "성장",
+   "url": "https://m.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1143&str_type=1&tab=1"
+  },
+  {
+   "id": "574",
+   "source": "출자사업알리미(TG)",
+   "title": "지역모펀드(경북·전남 지역혁신, 경북-포스코 혁신성장, 충남 기업성장 벤처펀드) 2026년 출자사업 선정 결과",
+   "date": "2026-12-03",
+   "deadline": "",
+   "lp": "한국벤처투자(모태펀드)",
+   "category": "모태",
+   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?pageNo=1&searchType=all&searchWord=&id=5253"
   }
  ],
  "all": [
+  {
+   "id": "5253",
+   "source": "모태펀드(KVIC)",
+   "title": "지역모펀드(경북·전남 지역혁신, 경북-포스코 혁신성장, 충남 기업성장 벤처펀드) 2026년 출자사업 선정 결과",
+   "date": "2026-12-03",
+   "deadline": "",
+   "lp": "한국벤처투자",
+   "category": "선정결과",
+   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5253"
+  },
   {
    "id": "5248",
    "source": "모태펀드(KVIC)",
@@ -214,16 +244,6 @@
    "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5161"
   },
   {
-   "id": "5159",
-   "source": "모태펀드(KVIC)",
-   "title": "2026년 LP 성장펀드(Track 2) 2차 출자사업 질의응답",
-   "date": "2026-10-06",
-   "deadline": "",
-   "lp": "한국벤처투자",
-   "category": "질의응답",
-   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5159"
-  },
-  {
    "id": "936",
    "source": "한국성장금융",
    "title": "【기타】혁신 프리미어 1000 투자 희망 기업 관련 안내",
@@ -232,6 +252,16 @@
    "lp": "한국성장금융",
    "category": "기타",
    "url": "https://m.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=936&str_type=1&tab=1"
+  },
+  {
+   "id": "1143",
+   "source": "한국성장금융",
+   "title": "【접수현황】「연기금투자풀 펀드」 상장기업 혁신성장펀드 위탁운용사 접수 현황",
+   "date": "2026-12-03",
+   "deadline": "",
+   "lp": "한국성장금융",
+   "category": "접수현황",
+   "url": "https://m.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1143&str_type=1&tab=1"
   },
   {
    "id": "1142",
@@ -522,16 +552,6 @@
    "lp": "한국성장금융",
    "category": "선정결과",
    "url": "https://m.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1100&str_type=1&tab=1"
-  },
-  {
-   "id": "1099",
-   "source": "한국성장금융",
-   "title": "【선정결과】「은행권 기후기술펀드 3호」 2026년 위탁운용사 선정 결과",
-   "date": "2026-07-30",
-   "deadline": "",
-   "lp": "한국성장금융",
-   "category": "선정결과",
-   "url": "https://m.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1099&str_type=1&tab=1"
   },
   {
    "id": "187480",
@@ -1454,26 +1474,6 @@
    "url": "https://www.kdb.co.kr/BOUBUF02N00.act?GmBrnId=&tabYn=&popupYn=&replyCntYn=&ECY_PWD=&_mnuId=IHIHIR0087&_PARAM_NAME=NEXT_DATA&_PARM_DATA=%7B%22ITR_NAC_ID_MNG_SNO%22%3A%22187716%22%2C%22ITR_BLB_ID%22%3A%22STD119%22%2C%22NAC_SNO%22%3A%22%22%2C%22SEARCH_CONDITION%22%3A%22ZZ%22%2C%22SEARCH_KEYWORD%22%3A%22%22%2C%22SEARCH_CATEGORY%22%3A%22ZZ%22%2C%22ORDER_TYPE%22%3A%22new%22%2C%22FIRST_MENU_ID%22%3A%22CHBIPR23N00%22%2C%22TAB%22%3A%22%22%2C%22viewPage%22%3A%2210%22%2C%22searchCondition%22%3A%22ZZ%22%2C%22searchKeyword%22%3A%22%22%2C%22searchCategory%22%3A%22ZZ%22%2C%22inqCntSotYn%22%3A%22%22%2C%22pageNo%22%3A1%2C%22GmBrnId%22%3A%22%22%2C%22tabYn%22%3A%22%22%2C%22popupYn%22%3A%22%22%2C%22replyCntYn%22%3A%22%22%7D"
   },
   {
-   "id": "553",
-   "source": "출자사업알리미(TG)",
-   "title": "『정책금융기관 글로벌 스케일업 협력펀드』 위탁운용사 선정 결과",
-   "date": "2026-11-04",
-   "deadline": "",
-   "lp": "한국산업은행",
-   "category": "산은",
-   "url": "https://m.kdb.co.kr/BOUBUF02N00.act?GmBrnId=&tabYn=&popupYn=&replyCntYn=&ECY_PWD=&_mnuId=IHIHMH0044&_PARAM_NAME=NEXT_DATA&_PARM_DATA=%7B%22ITR_NAC_ID_MNG_SNO%22%3A%22187716%22%2C%22ITR_BLB_ID%22%3A%22STD119%22%2C%22NAC_SNO%22%3A%22%22%2C%22SEARCH_CONDITION%22%3A%22ZZ%22%2C%22SEARCH_KEYWORD%22%3A%22%22%2C%22SEARCH_CATEGORY%22%3A%22ZZ%22%2C%22ORDER_TYPE%22%3A%22new%22%2C%22FIRST_MENU_ID%22%3A%22MHCSNI01N00%22%2C%22TAB%22%3A%22%22%2C%22viewPage%22%3A%2210%22%2C%22searchCondition%22%3A%22ZZ%22%2C%22searchKeyword%22%3A%22%22%2C%22searchCategory%22%3A%22ZZ%22%2C%22inqCntSotYn%22%3A%22%22%2C%22pageNo%22%3A1%2C%22GmBrnId%22%3A%22%22%2C%22tabYn%22%3A%22%22%2C%22popupYn%22%3A%22%22%2C%22replyCntYn%22%3A%22%22%7D"
-  },
-  {
-   "id": "554",
-   "source": "출자사업알리미(TG)",
-   "title": "【선정공고】(재공고)「성장사다리펀드2」 2026년(3차년도) 위탁운용사 선정계획 공고",
-   "date": "2026-11-09",
-   "deadline": "",
-   "lp": "한국성장금융",
-   "category": "성장",
-   "url": "https://m.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1134&str_type=1&tab=1"
-  },
-  {
    "id": "555",
    "source": "출자사업알리미(TG)",
    "title": "【제출서식】(재공고)「성장사다리펀드2」 2026년(3차년도) 위탁운용사 선정 제출서류 및 서식",
@@ -1652,6 +1652,26 @@
    "lp": "농업정책보험금융원",
    "category": "농금",
    "url": "https://www.apfs.kr/front/board/boardContentsView.do?miv_pageNo=1&miv_pageSize=&total_cnt=&LISTOP=&mode=W&contId=15287&delYn=N&menuId=41&boardId=10026&selTab=1&requestUrl=&searchKey=A&searchTxt="
+  },
+  {
+   "id": "573",
+   "source": "출자사업알리미(TG)",
+   "title": "【접수현황】「연기금투자풀 펀드」 상장기업 혁신성장펀드 위탁운용사 접수 현황",
+   "date": "2026-12-03",
+   "deadline": "",
+   "lp": "한국성장금융",
+   "category": "성장",
+   "url": "https://m.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1143&str_type=1&tab=1"
+  },
+  {
+   "id": "574",
+   "source": "출자사업알리미(TG)",
+   "title": "지역모펀드(경북·전남 지역혁신, 경북-포스코 혁신성장, 충남 기업성장 벤처펀드) 2026년 출자사업 선정 결과",
+   "date": "2026-12-03",
+   "deadline": "",
+   "lp": "한국벤처투자(모태펀드)",
+   "category": "모태",
+   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?pageNo=1&searchType=all&searchWord=&id=5253"
   },
   {
    "id": "50137",
@@ -1952,16 +1972,6 @@
    "lp": "과학기술인공제회",
    "category": "",
    "url": "https://www.sema.or.kr/sema/bbs/B0000022/view.do?nttId=143738&menuNo=200017&optn1=S&pageIndex=1"
-  },
-  {
-   "id": "139515",
-   "source": "과학기술인공제회",
-   "title": "[공고] 과학기술인공제회 국내 Pre-IPO 위탁운용사 선정 공고",
-   "date": "2026-02-27",
-   "deadline": "",
-   "lp": "과학기술인공제회",
-   "category": "",
-   "url": "https://www.sema.or.kr/sema/bbs/B0000022/view.do?nttId=139515&menuNo=200017&optn1=S&pageIndex=1"
   },
   {
    "id": "0040-26338",
@@ -2518,7 +2528,7 @@
   "경찰공제회": 1,
   "군인공제회": 5,
   "교직원공제회": 6,
-  "과학기술인공제회": 6,
+  "과학기술인공제회": 5,
   "우정사업본부": 30,
   "하나벤처스": 12,
   "신한벤처투자": 4,
