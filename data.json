@@ -1,55 +1,15 @@
 {
- "generated": "2026-12-08 08:07",
+ "generated": "2026-12-09 08:07",
  "new": [
   {
-   "id": "1144",
-   "source": "한국성장금융",
-   "title": "【선정공고】「IBK 국민성장펀드 1호」초장기기술투자펀드 매칭사업 위탁운용사 선정계획 공고",
-   "date": "2026-12-07",
-   "deadline": "",
-   "lp": "한국성장금융",
-   "category": "선정공고",
-   "url": "https://m.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1144&str_type=1&tab=1"
-  },
-  {
-   "id": "952",
-   "source": "VC협회(종합)",
-   "title": "상생협력 모펀드 출자사업 계획 공고",
-   "date": "2026-11-20",
-   "deadline": "2026-12-21",
-   "lp": "한국벤처투자",
-   "category": "",
-   "url": "http://kvca.mir9.co.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&po_no=952"
-  },
-  {
-   "id": "132043",
-   "source": "벤처투자종합포털(종합)",
-   "title": "상생협력 모펀드 출자사업 계획 공고",
-   "date": "2026-11-20",
-   "deadline": "2026-12-21",
-   "lp": "한국벤처투자",
-   "category": "",
-   "url": "https://www.vcs.go.kr/web/portal/bbs/invtnotice/132043?cp=1&pageSize=50&bcId=invtnotice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true"
-  },
-  {
-   "id": "576",
+   "id": "578",
    "source": "출자사업알리미(TG)",
-   "title": "「2026 IBK 혁신펀드」 출자사업 위탁운용사 선정계획 공고",
-   "date": "2026-12-07",
+   "title": "농림수산식품모태펀드 '26년 6차 추가 출자사업(농식품 계정) 공고",
+   "date": "2026-12-08",
    "deadline": "",
-   "lp": "IBK기업은행",
-   "category": "IBK",
-   "url": "https://www.ibk.co.kr/cyber/noticeDetailCyber.ibk?pageId=IR03010400&srno=317347"
-  },
-  {
-   "id": "577",
-   "source": "출자사업알리미(TG)",
-   "title": "【선정공고】「IBK 국민성장펀드 1호」초장기기술투자펀드 매칭사업 위탁운용사 선정계획 공고",
-   "date": "2026-12-07",
-   "deadline": "",
-   "lp": "한국성장금융",
-   "category": "성장",
-   "url": "https://m.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1144&str_type=1&tab=1"
+   "lp": "농업정책보험금융원",
+   "category": "농금",
+   "url": "https://www.apfs.kr/front/board/boardContentsView.do?miv_pageNo=1&miv_pageSize=&total_cnt=&LISTOP=&mode=W&contId=15292&delYn=N&menuId=41&boardId=10026&selTab=1&requestUrl=&searchKey=A&searchTxt="
   }
  ],
  "all": [
@@ -1484,16 +1444,6 @@
    "url": "https://www.kdb.co.kr/BOUBUF02N00.act?GmBrnId=&tabYn=&popupYn=&replyCntYn=&ECY_PWD=&_mnuId=IHIHIR0087&_PARAM_NAME=NEXT_DATA&_PARM_DATA=%7B%22ITR_NAC_ID_MNG_SNO%22%3A%22187716%22%2C%22ITR_BLB_ID%22%3A%22STD119%22%2C%22NAC_SNO%22%3A%22%22%2C%22SEARCH_CONDITION%22%3A%22ZZ%22%2C%22SEARCH_KEYWORD%22%3A%22%22%2C%22SEARCH_CATEGORY%22%3A%22ZZ%22%2C%22ORDER_TYPE%22%3A%22new%22%2C%22FIRST_MENU_ID%22%3A%22CHBIPR23N00%22%2C%22TAB%22%3A%22%22%2C%22viewPage%22%3A%2210%22%2C%22searchCondition%22%3A%22ZZ%22%2C%22searchKeyword%22%3A%22%22%2C%22searchCategory%22%3A%22ZZ%22%2C%22inqCntSotYn%22%3A%22%22%2C%22pageNo%22%3A1%2C%22GmBrnId%22%3A%22%22%2C%22tabYn%22%3A%22%22%2C%22popupYn%22%3A%22%22%2C%22replyCntYn%22%3A%22%22%7D"
   },
   {
-   "id": "558",
-   "source": "출자사업알리미(TG)",
-   "title": "2026년  LP 성장펀드(Track 2) 2차  출자사업  서류심사  결과",
-   "date": "2026-11-12",
-   "deadline": "",
-   "lp": "한국벤처투자(모태펀드)",
-   "category": "모태",
-   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?pageNo=1&searchType=all&searchWord=&id=5238"
-  },
-  {
    "id": "559",
    "source": "출자사업알리미(TG)",
    "title": "2026년  LP 성장펀드(Track 2) 3차 출자사업 접수현황",
@@ -1684,6 +1634,16 @@
    "url": "https://m.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1144&str_type=1&tab=1"
   },
   {
+   "id": "578",
+   "source": "출자사업알리미(TG)",
+   "title": "농림수산식품모태펀드 '26년 6차 추가 출자사업(농식품 계정) 공고",
+   "date": "2026-12-08",
+   "deadline": "",
+   "lp": "농업정책보험금융원",
+   "category": "농금",
+   "url": "https://www.apfs.kr/front/board/boardContentsView.do?miv_pageNo=1&miv_pageSize=&total_cnt=&LISTOP=&mode=W&contId=15292&delYn=N&menuId=41&boardId=10026&selTab=1&requestUrl=&searchKey=A&searchTxt="
+  },
+  {
    "id": "50137",
    "source": "KIF(KTOA)",
    "title": "2026년 KIF투자조합 자펀드 업무집행조합원 선정 결과",
@@ -1732,16 +1692,6 @@
    "lp": "KIF(한국IT펀드)",
    "category": "",
    "url": "https://www.ktoa.or.kr/ko/notice/bidding/view?pageIndex=1&pageRowSize=10&listRowSize=10&detailsKey=50100&q=&f=1"
-  },
-  {
-   "id": "50098",
-   "source": "KIF(KTOA)",
-   "title": "2025년 KIF투자조합 업무집행조합원 1차 심의 결과",
-   "date": "2025-09-16",
-   "deadline": "",
-   "lp": "KIF(한국IT펀드)",
-   "category": "",
-   "url": "https://www.ktoa.or.kr/ko/notice/bidding/view?pageIndex=1&pageRowSize=10&listRowSize=10&detailsKey=50098&q=&f=1"
   },
   {
    "id": "164169",
@@ -2274,16 +2224,6 @@
    "url": "https://www.kpasset.go.kr/board.es?mid=a10510000000&bid=0042&act=view&list_no=406"
   },
   {
-   "id": "0041-374",
-   "source": "우정사업본부",
-   "title": "2026년 우체국금융 국내부동산 리츠 위탁운용사 선정 1차 정량평가 결과 안내",
-   "date": "2026-06-08",
-   "deadline": "",
-   "lp": "우정사업본부",
-   "category": "예금",
-   "url": "https://www.kpasset.go.kr/board.es?mid=a10510000000&bid=0041&act=view&list_no=374"
-  },
-  {
    "id": "25",
    "source": "하나벤처스",
    "title": "하나 모두 성장 K-미래전략산업 벤처 모펀드 2026_2026년-2차 출자사업 선정 결과",
@@ -2522,14 +2462,14 @@
   "벤처투자종합포털(종합)": 50,
   "산업은행": 1,
   "출자사업알리미(TG)": 20,
-  "KIF(KTOA)": 6,
+  "KIF(KTOA)": 5,
   "중소기업중앙회": 5,
   "행정공제회": 2,
   "경찰공제회": 1,
   "군인공제회": 5,
   "교직원공제회": 6,
   "과학기술인공제회": 5,
-  "우정사업본부": 30,
+  "우정사업본부": 29,
   "하나벤처스": 11,
   "신한벤처투자": 4,
   "키움인베스트먼트": 4,
