@@ -1,18 +1,38 @@
 {
- "generated": "2026-12-09 08:07",
+ "generated": "2026-12-10 08:07",
  "new": [
   {
-   "id": "578",
-   "source": "출자사업알리미(TG)",
-   "title": "농림수산식품모태펀드 '26년 6차 추가 출자사업(농식품 계정) 공고",
-   "date": "2026-12-08",
+   "id": "5261",
+   "source": "모태펀드(KVIC)",
+   "title": "2026년 LP 성장펀드(Track 2) 3차 출자사업 서류심사 결과",
+   "date": "2026-12-09",
    "deadline": "",
-   "lp": "농업정책보험금융원",
-   "category": "농금",
-   "url": "https://www.apfs.kr/front/board/boardContentsView.do?miv_pageNo=1&miv_pageSize=&total_cnt=&LISTOP=&mode=W&contId=15292&delYn=N&menuId=41&boardId=10026&selTab=1&requestUrl=&searchKey=A&searchTxt="
+   "lp": "한국벤처투자",
+   "category": "서류결과",
+   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5261"
+  },
+  {
+   "id": "579",
+   "source": "출자사업알리미(TG)",
+   "title": "2026년 LP 성장펀드(Track 2) 3차 출자사업 서류심사 결과",
+   "date": "2026-12-09",
+   "deadline": "",
+   "lp": "한국벤처투자(모태펀드)",
+   "category": "모태",
+   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?pageNo=1&searchType=all&searchWord=&id=5261"
   }
  ],
  "all": [
+  {
+   "id": "5261",
+   "source": "모태펀드(KVIC)",
+   "title": "2026년 LP 성장펀드(Track 2) 3차 출자사업 서류심사 결과",
+   "date": "2026-12-09",
+   "deadline": "",
+   "lp": "한국벤처투자",
+   "category": "서류결과",
+   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5261"
+  },
   {
    "id": "5253",
    "source": "모태펀드(KVIC)",
@@ -202,16 +222,6 @@
    "lp": "한국벤처투자",
    "category": "선정결과",
    "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5164"
-  },
-  {
-   "id": "5161",
-   "source": "모태펀드(KVIC)",
-   "title": "지역모펀드(경북·전남 지역혁신, 경북-포스코 혁신성장, 충남 기업성장) 2026년 출자사업 접수 현황",
-   "date": "2026-10-06",
-   "deadline": "",
-   "lp": "한국벤처투자",
-   "category": "접수현황",
-   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5161"
   },
   {
    "id": "936",
@@ -1444,16 +1454,6 @@
    "url": "https://www.kdb.co.kr/BOUBUF02N00.act?GmBrnId=&tabYn=&popupYn=&replyCntYn=&ECY_PWD=&_mnuId=IHIHIR0087&_PARAM_NAME=NEXT_DATA&_PARM_DATA=%7B%22ITR_NAC_ID_MNG_SNO%22%3A%22187716%22%2C%22ITR_BLB_ID%22%3A%22STD119%22%2C%22NAC_SNO%22%3A%22%22%2C%22SEARCH_CONDITION%22%3A%22ZZ%22%2C%22SEARCH_KEYWORD%22%3A%22%22%2C%22SEARCH_CATEGORY%22%3A%22ZZ%22%2C%22ORDER_TYPE%22%3A%22new%22%2C%22FIRST_MENU_ID%22%3A%22CHBIPR23N00%22%2C%22TAB%22%3A%22%22%2C%22viewPage%22%3A%2210%22%2C%22searchCondition%22%3A%22ZZ%22%2C%22searchKeyword%22%3A%22%22%2C%22searchCategory%22%3A%22ZZ%22%2C%22inqCntSotYn%22%3A%22%22%2C%22pageNo%22%3A1%2C%22GmBrnId%22%3A%22%22%2C%22tabYn%22%3A%22%22%2C%22popupYn%22%3A%22%22%2C%22replyCntYn%22%3A%22%22%7D"
   },
   {
-   "id": "559",
-   "source": "출자사업알리미(TG)",
-   "title": "2026년  LP 성장펀드(Track 2) 3차 출자사업 접수현황",
-   "date": "2026-11-16",
-   "deadline": "",
-   "lp": "한국벤처투자(모태펀드)",
-   "category": "모태",
-   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?pageNo=1&searchType=all&searchWord=&id=5240"
-  },
-  {
    "id": "560",
    "source": "출자사업알리미(TG)",
    "title": "2026년 농림수산식품모태펀드 5차 추가 출자사업(농식품 계정) 접수현황",
@@ -1644,6 +1644,16 @@
    "url": "https://www.apfs.kr/front/board/boardContentsView.do?miv_pageNo=1&miv_pageSize=&total_cnt=&LISTOP=&mode=W&contId=15292&delYn=N&menuId=41&boardId=10026&selTab=1&requestUrl=&searchKey=A&searchTxt="
   },
   {
+   "id": "579",
+   "source": "출자사업알리미(TG)",
+   "title": "2026년 LP 성장펀드(Track 2) 3차 출자사업 서류심사 결과",
+   "date": "2026-12-09",
+   "deadline": "",
+   "lp": "한국벤처투자(모태펀드)",
+   "category": "모태",
+   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?pageNo=1&searchType=all&searchWord=&id=5261"
+  },
+  {
    "id": "50137",
    "source": "KIF(KTOA)",
    "title": "2026년 KIF투자조합 자펀드 업무집행조합원 선정 결과",
@@ -1752,16 +1762,6 @@
    "lp": "행정공제회",
    "category": "기업투자팀",
    "url": "https://www.poba.or.kr/bbs/selectNttDetail?sechBbsSeq=10&sechBbstSeq=97862"
-  },
-  {
-   "id": "96920",
-   "source": "행정공제회",
-   "title": "회원복지재원 위탁운용사 선정 공고",
-   "date": "2026-07-27",
-   "deadline": "",
-   "lp": "행정공제회",
-   "category": "회원전략팀",
-   "url": "https://www.poba.or.kr/bbs/selectNttDetail?sechBbsSeq=10&sechBbstSeq=96920"
   },
   {
    "id": "b38984",
@@ -2464,7 +2464,7 @@
   "출자사업알리미(TG)": 20,
   "KIF(KTOA)": 5,
   "중소기업중앙회": 5,
-  "행정공제회": 2,
+  "행정공제회": 1,
   "경찰공제회": 1,
   "군인공제회": 5,
   "교직원공제회": 6,
