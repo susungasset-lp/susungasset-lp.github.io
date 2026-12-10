@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-10 08:07",
+ "generated": "2026-12-11 08:07",
  "new": [
   {
-   "id": "5261",
-   "source": "모태펀드(KVIC)",
-   "title": "2026년 LP 성장펀드(Track 2) 3차 출자사업 서류심사 결과",
-   "date": "2026-12-09",
-   "deadline": "",
-   "lp": "한국벤처투자",
-   "category": "서류결과",
-   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5261"
+   "id": "953",
+   "source": "VC협회(종합)",
+   "title": "[여수시] 「여수미래펀드 1호」 업무집행조합원(운용사) 모집 공",
+   "date": "2026-12-10",
+   "deadline": "2026-12-30",
+   "lp": "여수시",
+   "category": "",
+   "url": "http://kvca.mir9.co.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&po_no=953"
   },
   {
-   "id": "579",
-   "source": "출자사업알리미(TG)",
-   "title": "2026년 LP 성장펀드(Track 2) 3차 출자사업 서류심사 결과",
-   "date": "2026-12-09",
-   "deadline": "",
-   "lp": "한국벤처투자(모태펀드)",
-   "category": "모태",
-   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?pageNo=1&searchType=all&searchWord=&id=5261"
+   "id": "132080",
+   "source": "벤처투자종합포털(종합)",
+   "title": "[여수시] 「여수미래펀드 1호」 업무집행조합원(운용사) 모집 공",
+   "date": "2026-12-10",
+   "deadline": "2026-12-30",
+   "lp": "여수시",
+   "category": "",
+   "url": "https://www.vcs.go.kr/web/portal/bbs/invtnotice/132080?cp=1&pageSize=50&bcId=invtnotice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true"
   }
  ],
  "all": [
@@ -744,6 +744,16 @@
    "url": "https://ngf.kdb.co.kr/GFIMMG01N00.act"
   },
   {
+   "id": "953",
+   "source": "VC협회(종합)",
+   "title": "[여수시] 「여수미래펀드 1호」 업무집행조합원(운용사) 모집 공",
+   "date": "2026-12-10",
+   "deadline": "2026-12-30",
+   "lp": "여수시",
+   "category": "",
+   "url": "http://kvca.mir9.co.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&po_no=953"
+  },
+  {
    "id": "952",
    "source": "VC협회(종합)",
    "title": "상생협력 모펀드 출자사업 계획 공고",
@@ -934,14 +944,14 @@
    "url": "http://kvca.mir9.co.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&po_no=894"
   },
   {
-   "id": "893",
-   "source": "VC협회(종합)",
-   "title": "’26년 군인공제회 국내 PE·VC 블라인드 펀드 선정계획 공고",
-   "date": "2026-08-31",
-   "deadline": "2026-08-14",
-   "lp": "군인공제회",
+   "id": "132080",
+   "source": "벤처투자종합포털(종합)",
+   "title": "[여수시] 「여수미래펀드 1호」 업무집행조합원(운용사) 모집 공",
+   "date": "2026-12-10",
+   "deadline": "2026-12-30",
+   "lp": "여수시",
    "category": "",
-   "url": "http://kvca.mir9.co.kr/Program/invest/listbody.html?a_gb=board&a_cd=8&a_item=0&sm=2_2_2&po_no=893"
+   "url": "https://www.vcs.go.kr/web/portal/bbs/invtnotice/132080?cp=1&pageSize=50&bcId=invtnotice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true"
   },
   {
    "id": "132043",
@@ -1432,16 +1442,6 @@
    "lp": "한국벤처투자",
    "category": "",
    "url": "https://www.vcs.go.kr/web/portal/bbs/invtnotice/130263?cp=1&pageSize=50&bcId=invtnotice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true"
-  },
-  {
-   "id": "130262",
-   "source": "벤처투자종합포털(종합)",
-   "title": "의정부시 미래산업 육성 펀드 업무집행조합원(운용사) 모집 공고",
-   "date": "2026-04-30",
-   "deadline": "2026-05-15",
-   "lp": "의정부시",
-   "category": "",
-   "url": "https://www.vcs.go.kr/web/portal/bbs/invtnotice/130262?cp=1&pageSize=50&bcId=invtnotice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true"
   },
   {
    "id": "187716",
