@@ -1,6 +1,27 @@
 {
- "generated": "2026-12-16 08:07",
- "new": [],
+ "generated": "2026-12-17 08:07",
+ "new": [
+  {
+   "id": "581",
+   "source": "출자사업알리미(TG)",
+   "title": "2026년 농림수산식품모태펀드 6차 추가 출자사업(농식품 계정) 접수현황",
+   "date": "2026-12-16",
+   "deadline": "",
+   "lp": "농업정책보험금융원",
+   "category": "농금",
+   "url": "https://www.apfs.kr/front/board/boardContentsView.do?miv_pageNo=1&miv_pageSize=&total_cnt=&LISTOP=&mode=W&contId=15305&delYn=N&menuId=41&boardId=10026&selTab=1&requestUrl=&searchKey=A&searchTxt="
+  },
+  {
+   "id": "0042-458",
+   "source": "우정사업본부",
+   "title": "2026년 우체국보험 해외채권 글로벌크레딧형 신규운용사 최종 선정 결과 공고",
+   "date": "2026-12-16",
+   "deadline": "",
+   "lp": "우정사업본부",
+   "category": "보험",
+   "url": "https://www.kpasset.go.kr/board.es?mid=a10510000000&bid=0042&act=view&list_no=458"
+  }
+ ],
  "all": [
   {
    "id": "5261",
@@ -1423,16 +1444,6 @@
    "url": "https://www.vcs.go.kr/web/portal/bbs/invtnotice/130265?cp=1&pageSize=50&bcId=invtnotice&baNotice=false&baCommSelec=false&baOpenDay=false&baUse=true"
   },
   {
-   "id": "561",
-   "source": "출자사업알리미(TG)",
-   "title": "2026년 LP 성장펀드(Track 2) 2차 출자사업 선정 결과",
-   "date": "2026-11-19",
-   "deadline": "",
-   "lp": "한국벤처투자(모태펀드)",
-   "category": "모태",
-   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?pageNo=1&searchType=all&searchWord=&id=5241"
-  },
-  {
    "id": "562",
    "source": "출자사업알리미(TG)",
    "title": "【선정공고】「연기금투자풀 펀드」 상장기업 혁신성장펀드 위탁운용사 선정계획 공고",
@@ -1621,6 +1632,16 @@
    "lp": "한국성장금융",
    "category": "성장",
    "url": "https://m.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1145&str_type=1&tab=1"
+  },
+  {
+   "id": "581",
+   "source": "출자사업알리미(TG)",
+   "title": "2026년 농림수산식품모태펀드 6차 추가 출자사업(농식품 계정) 접수현황",
+   "date": "2026-12-16",
+   "deadline": "",
+   "lp": "농업정책보험금융원",
+   "category": "농금",
+   "url": "https://www.apfs.kr/front/board/boardContentsView.do?miv_pageNo=1&miv_pageSize=&total_cnt=&LISTOP=&mode=W&contId=15305&delYn=N&menuId=41&boardId=10026&selTab=1&requestUrl=&searchKey=A&searchTxt="
   },
   {
    "id": "50137",
@@ -1901,6 +1922,16 @@
    "lp": "과학기술인공제회",
    "category": "",
    "url": "https://www.sema.or.kr/sema/bbs/B0000022/view.do?nttId=143738&menuNo=200017&optn1=S&pageIndex=1"
+  },
+  {
+   "id": "0042-458",
+   "source": "우정사업본부",
+   "title": "2026년 우체국보험 해외채권 글로벌크레딧형 신규운용사 최종 선정 결과 공고",
+   "date": "2026-12-16",
+   "deadline": "",
+   "lp": "우정사업본부",
+   "category": "보험",
+   "url": "https://www.kpasset.go.kr/board.es?mid=a10510000000&bid=0042&act=view&list_no=458"
   },
   {
    "id": "0040-26338",
@@ -2428,7 +2459,7 @@
   "군인공제회": 5,
   "교직원공제회": 6,
   "과학기술인공제회": 5,
-  "우정사업본부": 28,
+  "우정사업본부": 29,
   "하나벤처스": 11,
   "신한벤처투자": 4,
   "키움인베스트먼트": 4,
