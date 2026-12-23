@@ -1,65 +1,15 @@
 {
- "generated": "2026-12-23 08:07",
+ "generated": "2026-12-24 08:07",
  "new": [
   {
-   "id": "5269",
-   "source": "모태펀드(KVIC)",
-   "title": "모태펀드(특허계정) 2026년 11월 수시 출자사업 1차 심의 중 서류심사 결과",
-   "date": "2026-12-22",
+   "id": "1147",
+   "source": "한국성장금융",
+   "title": "【선정공고】「기술혁신전문펀드 7호」3차 (산업 생태계 펀드) 위탁운용사 선정계획 공고",
+   "date": "2026-12-23",
    "deadline": "",
-   "lp": "한국벤처투자",
-   "category": "서류결과",
-   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5269"
-  },
-  {
-   "id": "5268",
-   "source": "모태펀드(KVIC)",
-   "title": "모태펀드(중기부 소관) 2026년 LP 성장펀드(Track 1) 출자사업 선정 결과",
-   "date": "2026-12-22",
-   "deadline": "",
-   "lp": "한국벤처투자",
-   "category": "선정결과",
-   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5268"
-  },
-  {
-   "id": "5267",
-   "source": "모태펀드(KVIC)",
-   "title": "2026년 LP 성장펀드(Track 2) 3차 출자사업 선정 결과",
-   "date": "2026-12-22",
-   "deadline": "",
-   "lp": "한국벤처투자",
-   "category": "선정결과",
-   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5267"
-  },
-  {
-   "id": "584",
-   "source": "출자사업알리미(TG)",
-   "title": "2026년 LP 성장펀드(Track 2) 3차 출자사업 선정 결과",
-   "date": "2026-12-22",
-   "deadline": "",
-   "lp": "한국벤처투자(모태펀드)",
-   "category": "모태",
-   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?pageNo=1&searchType=all&searchWord=&id=5267"
-  },
-  {
-   "id": "585",
-   "source": "출자사업알리미(TG)",
-   "title": "모태펀드(중기부 소관) 2026년 LP 성장펀드(Track 1) 출자사업 선정 결과",
-   "date": "2026-12-22",
-   "deadline": "",
-   "lp": "한국벤처투자(모태펀드)",
-   "category": "모태",
-   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?pageNo=1&searchType=all&searchWord=&id=5268"
-  },
-  {
-   "id": "586",
-   "source": "출자사업알리미(TG)",
-   "title": "모태펀드(특허계정) 2026년 11월 수시 출자사업 1차 심의 중 서류심사 결과",
-   "date": "2026-12-22",
-   "deadline": "",
-   "lp": "한국벤처투자(모태펀드)",
-   "category": "모태",
-   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?pageNo=1&searchType=all&searchWord=&id=5269"
+   "lp": "한국성장금융",
+   "category": "선정공고",
+   "url": "https://m.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1147&str_type=1&tab=1"
   }
  ],
  "all": [
@@ -272,6 +222,16 @@
    "lp": "한국성장금융",
    "category": "기타",
    "url": "https://m.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=936&str_type=1&tab=1"
+  },
+  {
+   "id": "1147",
+   "source": "한국성장금융",
+   "title": "【선정공고】「기술혁신전문펀드 7호」3차 (산업 생태계 펀드) 위탁운용사 선정계획 공고",
+   "date": "2026-12-23",
+   "deadline": "",
+   "lp": "한국성장금융",
+   "category": "선정공고",
+   "url": "https://m.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1147&str_type=1&tab=1"
   },
   {
    "id": "1146",
@@ -562,16 +522,6 @@
    "lp": "한국성장금융",
    "category": "접수현황",
    "url": "https://m.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1107&str_type=1&tab=1"
-  },
-  {
-   "id": "1106",
-   "source": "한국성장금융",
-   "title": "【접수현황】「K-컬처 밸류업 펀드」위탁운용사 접수 현황",
-   "date": "2026-08-13",
-   "deadline": "",
-   "lp": "한국성장금융",
-   "category": "접수현황",
-   "url": "https://m.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1106&str_type=1&tab=1"
   },
   {
    "id": "187480",
