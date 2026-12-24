@@ -1,18 +1,28 @@
 {
- "generated": "2026-12-24 08:07",
+ "generated": "2026-12-25 08:07",
  "new": [
   {
-   "id": "1147",
-   "source": "한국성장금융",
-   "title": "【선정공고】「기술혁신전문펀드 7호」3차 (산업 생태계 펀드) 위탁운용사 선정계획 공고",
-   "date": "2026-12-23",
+   "id": "5271",
+   "source": "모태펀드(KVIC)",
+   "title": "2026년 상생협력 모펀드 출자사업 접수햔황",
+   "date": "2026-12-24",
    "deadline": "",
-   "lp": "한국성장금융",
-   "category": "선정공고",
-   "url": "https://m.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1147&str_type=1&tab=1"
+   "lp": "한국벤처투자",
+   "category": "접수현황",
+   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5271"
   }
  ],
  "all": [
+  {
+   "id": "5271",
+   "source": "모태펀드(KVIC)",
+   "title": "2026년 상생협력 모펀드 출자사업 접수햔황",
+   "date": "2026-12-24",
+   "deadline": "",
+   "lp": "한국벤처투자",
+   "category": "접수현황",
+   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5271"
+  },
   {
    "id": "5269",
    "source": "모태펀드(KVIC)",
@@ -202,16 +212,6 @@
    "lp": "한국벤처투자",
    "category": "출자계획",
    "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5179"
-  },
-  {
-   "id": "5173",
-   "source": "모태펀드(KVIC)",
-   "title": "2026년 해외VC 글로벌 펀드 출자사업 (3차) 접수 현황",
-   "date": "2026-10-19",
-   "deadline": "",
-   "lp": "한국벤처투자",
-   "category": "접수현황",
-   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5173"
   },
   {
    "id": "936",
@@ -2174,16 +2174,6 @@
    "url": "https://www.kpasset.go.kr/board.es?mid=a10509000000&bid=0040&act=view&list_no=26297"
   },
   {
-   "id": "0042-407",
-   "source": "우정사업본부",
-   "title": "2026년 우체국보험 국내부동산 멀티전략(상장리츠 및 담보대출) 펀드 위탁운용사 선정 정량평가 결과 안내",
-   "date": "2026-06-24",
-   "deadline": "",
-   "lp": "우정사업본부",
-   "category": "보험",
-   "url": "https://www.kpasset.go.kr/board.es?mid=a10510000000&bid=0042&act=view&list_no=407"
-  },
-  {
    "id": "25",
    "source": "하나벤처스",
    "title": "하나 모두 성장 K-미래전략산업 벤처 모펀드 2026_2026년-2차 출자사업 선정 결과",
@@ -2429,7 +2419,7 @@
   "군인공제회": 5,
   "교직원공제회": 6,
   "과학기술인공제회": 5,
-  "우정사업본부": 27,
+  "우정사업본부": 26,
   "하나벤처스": 11,
   "신한벤처투자": 4,
   "키움인베스트먼트": 4,
