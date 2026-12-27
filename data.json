@@ -1,17 +1,6 @@
 {
- "generated": "2026-12-25 08:07",
- "new": [
-  {
-   "id": "5271",
-   "source": "모태펀드(KVIC)",
-   "title": "2026년 상생협력 모펀드 출자사업 접수햔황",
-   "date": "2026-12-24",
-   "deadline": "",
-   "lp": "한국벤처투자",
-   "category": "접수현황",
-   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5271"
-  }
- ],
+ "generated": "2026-12-28 08:07",
+ "new": [],
  "all": [
   {
    "id": "5271",
@@ -2154,26 +2143,6 @@
    "url": "https://www.kpasset.go.kr/board.es?mid=a10510000000&bid=0042&act=view&list_no=427"
   },
   {
-   "id": "0042-426",
-   "source": "우정사업본부",
-   "title": "2026년 우체국보험 국내부동산 멀티전략 펀드 위탁운용사 우선협상대상자 선정 결과 안내",
-   "date": "2026-06-26",
-   "deadline": "",
-   "lp": "우정사업본부",
-   "category": "보험",
-   "url": "https://www.kpasset.go.kr/board.es?mid=a10510000000&bid=0042&act=view&list_no=426"
-  },
-  {
-   "id": "0040-26297",
-   "source": "우정사업본부",
-   "title": "우체국보험 해외주식 신규운용사(글로벌형) 선정 1차 정량평가 결과",
-   "date": "2026-06-25",
-   "deadline": "",
-   "lp": "우정사업본부",
-   "category": "공지",
-   "url": "https://www.kpasset.go.kr/board.es?mid=a10509000000&bid=0040&act=view&list_no=26297"
-  },
-  {
    "id": "25",
    "source": "하나벤처스",
    "title": "하나 모두 성장 K-미래전략산업 벤처 모펀드 2026_2026년-2차 출자사업 선정 결과",
@@ -2419,7 +2388,7 @@
   "군인공제회": 5,
   "교직원공제회": 6,
   "과학기술인공제회": 5,
-  "우정사업본부": 26,
+  "우정사업본부": 24,
   "하나벤처스": 11,
   "신한벤처투자": 4,
   "키움인베스트먼트": 4,
