@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-28 08:07",
+ "generated": "2026-12-29 08:07",
  "new": [],
  "all": [
   {
    "id": "5271",
    "source": "모태펀드(KVIC)",
-   "title": "2026년 상생협력 모펀드 출자사업 접수햔황",
-   "date": "2026-12-24",
+   "title": "2026년 상생협력 모펀드 출자사업 접수현황",
+   "date": "2026-12-28",
    "deadline": "",
    "lp": "한국벤처투자",
    "category": "접수현황",
@@ -1713,16 +1713,6 @@
    "url": "https://www.kbiz.or.kr/ko/contents/bbs/view.do?seq=163777&topFixYn=N&mnSeq=211"
   },
   {
-   "id": "163452",
-   "source": "중소기업중앙회",
-   "title": "[사업공고] 2026년도 중소기업중앙회 국내 블라인드 펀드 선정 공고",
-   "date": "2026-07-10",
-   "deadline": "",
-   "lp": "중소기업중앙회",
-   "category": "",
-   "url": "https://www.kbiz.or.kr/ko/contents/bbs/view.do?seq=163452&topFixYn=N&mnSeq=211"
-  },
-  {
    "id": "97862",
    "source": "행정공제회",
    "title": "헤지펀드 위탁운용사 선정 공고",
@@ -2382,7 +2372,7 @@
   "산업은행": 0,
   "출자사업알리미(TG)": 20,
   "KIF(KTOA)": 5,
-  "중소기업중앙회": 5,
+  "중소기업중앙회": 4,
   "행정공제회": 1,
   "경찰공제회": 1,
   "군인공제회": 5,
