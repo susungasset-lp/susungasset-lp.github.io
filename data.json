@@ -1,7 +1,38 @@
 {
- "generated": "2026-12-30 08:07",
- "new": [],
+ "generated": "2026-12-31 08:07",
+ "new": [
+  {
+   "id": "5280",
+   "source": "모태펀드(KVIC)",
+   "title": "모태펀드(특허계정) 2026년 11월 수시 출자사업 선정 결과",
+   "date": "2026-12-30",
+   "deadline": "",
+   "lp": "한국벤처투자",
+   "category": "선정결과",
+   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5280"
+  },
+  {
+   "id": "1149",
+   "source": "한국성장금융",
+   "title": "【선정결과】「연기금투자풀 펀드」 상장기업 혁신성장펀드 위탁운용사 선정 결과",
+   "date": "2026-12-30",
+   "deadline": "",
+   "lp": "한국성장금융",
+   "category": "선정결과",
+   "url": "https://m.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1149&str_type=1&tab=1"
+  }
+ ],
  "all": [
+  {
+   "id": "5280",
+   "source": "모태펀드(KVIC)",
+   "title": "모태펀드(특허계정) 2026년 11월 수시 출자사업 선정 결과",
+   "date": "2026-12-30",
+   "deadline": "",
+   "lp": "한국벤처투자",
+   "category": "선정결과",
+   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5280"
+  },
   {
    "id": "5271",
    "source": "모태펀드(KVIC)",
@@ -193,16 +224,6 @@
    "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5180"
   },
   {
-   "id": "5179",
-   "source": "모태펀드(KVIC)",
-   "title": "2026년 LP 성장펀드(Track 2) 3차 출자사업 계획 공고",
-   "date": "2026-10-21",
-   "deadline": "",
-   "lp": "한국벤처투자",
-   "category": "출자계획",
-   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5179"
-  },
-  {
    "id": "936",
    "source": "한국성장금융",
    "title": "【기타】혁신 프리미어 1000 투자 희망 기업 관련 안내",
@@ -211,6 +232,16 @@
    "lp": "한국성장금융",
    "category": "기타",
    "url": "https://m.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=936&str_type=1&tab=1"
+  },
+  {
+   "id": "1149",
+   "source": "한국성장금융",
+   "title": "【선정결과】「연기금투자풀 펀드」 상장기업 혁신성장펀드 위탁운용사 선정 결과",
+   "date": "2026-12-30",
+   "deadline": "",
+   "lp": "한국성장금융",
+   "category": "선정결과",
+   "url": "https://m.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1149&str_type=1&tab=1"
   },
   {
    "id": "1147",
@@ -501,16 +532,6 @@
    "lp": "한국성장금융",
    "category": "접수현황",
    "url": "https://m.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1108&str_type=1&tab=1"
-  },
-  {
-   "id": "1107",
-   "source": "한국성장금융",
-   "title": "【접수현황】「부산 미래산업 전환펀드(2차)」 위탁운용사 접수 현황",
-   "date": "2026-08-14",
-   "deadline": "",
-   "lp": "한국성장금융",
-   "category": "접수현황",
-   "url": "https://m.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1107&str_type=1&tab=1"
   },
   {
    "id": "187480",
