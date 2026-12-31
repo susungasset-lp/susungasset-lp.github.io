@@ -1,28 +1,48 @@
 {
- "generated": "2026-12-31 08:07",
+ "generated": "2027-01-01 08:07",
  "new": [
   {
-   "id": "5280",
+   "id": "5289",
    "source": "모태펀드(KVIC)",
-   "title": "모태펀드(특허계정) 2026년 11월 수시 출자사업 선정 결과",
-   "date": "2026-12-30",
+   "title": "지역모펀드(울산, 대전, 전북, 대구경북, 전남광주) 2026년 1차 출자사업 계획 공고",
+   "date": "2026-12-31",
    "deadline": "",
    "lp": "한국벤처투자",
-   "category": "선정결과",
-   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5280"
+   "category": "출자계획",
+   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5289"
   },
   {
-   "id": "1149",
-   "source": "한국성장금융",
-   "title": "【선정결과】「연기금투자풀 펀드」 상장기업 혁신성장펀드 위탁운용사 선정 결과",
-   "date": "2026-12-30",
+   "id": "5277",
+   "source": "모태펀드(KVIC)",
+   "title": "모태펀드(과기정통부) 2026년 12월 수시 출자사업 계획 공고",
+   "date": "2026-12-31",
    "deadline": "",
-   "lp": "한국성장금융",
-   "category": "선정결과",
-   "url": "https://m.kgrowth.or.kr/notice_view.asp?page=1&search_colume=&search_text=&idx=1149&str_type=1&tab=1"
+   "lp": "한국벤처투자",
+   "category": "출자계획",
+   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5277"
   }
  ],
  "all": [
+  {
+   "id": "5289",
+   "source": "모태펀드(KVIC)",
+   "title": "지역모펀드(울산, 대전, 전북, 대구경북, 전남광주) 2026년 1차 출자사업 계획 공고",
+   "date": "2026-12-31",
+   "deadline": "",
+   "lp": "한국벤처투자",
+   "category": "출자계획",
+   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5289"
+  },
+  {
+   "id": "5277",
+   "source": "모태펀드(KVIC)",
+   "title": "모태펀드(과기정통부) 2026년 12월 수시 출자사업 계획 공고",
+   "date": "2026-12-31",
+   "deadline": "",
+   "lp": "한국벤처투자",
+   "category": "출자계획",
+   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5277"
+  },
   {
    "id": "5280",
    "source": "모태펀드(KVIC)",
@@ -202,26 +222,6 @@
    "lp": "한국벤처투자",
    "category": "질의응답",
    "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5213"
-  },
-  {
-   "id": "5201",
-   "source": "모태펀드(KVIC)",
-   "title": "2026년 LP 성장펀드(Track 2) 2차 출자사업 접수현황",
-   "date": "2026-10-27",
-   "deadline": "",
-   "lp": "한국벤처투자",
-   "category": "출자계획",
-   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5201"
-  },
-  {
-   "id": "5180",
-   "source": "모태펀드(KVIC)",
-   "title": "2026년 LP 성장펀드(Track 2) 1차 출자사업 선정 결과",
-   "date": "2026-10-23",
-   "deadline": "",
-   "lp": "한국벤처투자",
-   "category": "선정결과",
-   "url": "https://www.kvic.or.kr/notice/kvic-notice/investment-business-notice?id=5180"
   },
   {
    "id": "936",
